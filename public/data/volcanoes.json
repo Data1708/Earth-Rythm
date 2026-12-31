@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T13:18:22.921Z",
+  "generatedAt": "2026-12-31T13:36:37.733Z",
   "sources": {
     "smithsonianRSS": "https://volcano.si.edu/news/WeeklyVolcanoRSS.xml",
     "usgsHANS": "https://volcanoes.usgs.gov/hans-public/api/volcano/getElevatedVolcanoes"
   },
   "counts": {
     "total": 45,
-    "reportedThisWeek": 11,
+    "reportedThisWeek": 12,
     "warning": 1,
     "watch": 9,
     "advisory": 35
@@ -158,9 +158,10 @@
       "lat": 10.412,
       "lon": 123.132,
       "level": "watch",
-      "reportedThisWeek": false,
+      "reportedThisWeek": true,
       "sources": [
-        "baseline"
+        "baseline",
+        "smithsonian-rss(fuzzy)"
       ]
     },
     {
@@ -169,9 +170,10 @@
       "lat": 13.257,
       "lon": 123.685,
       "level": "advisory",
-      "reportedThisWeek": false,
+      "reportedThisWeek": true,
       "sources": [
-        "baseline"
+        "baseline",
+        "smithsonian-rss(fuzzy)"
       ]
     },
     {
@@ -504,10 +506,9 @@
       "lat": 20.42,
       "lon": 145.03,
       "level": "advisory",
-      "reportedThisWeek": true,
+      "reportedThisWeek": false,
       "sources": [
         "baseline",
-        "smithsonian-rss(fuzzy)",
         "usgs-hans"
       ]
     },
